@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Draw the Cutest Puppy (u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8) — a program that draws ONE cute puppy image with code to /output/entry.png. Built with the brainstorming skill (concept: giant close-up golden puppy face, one ear flopped down + one ear perked up, huge glossy eyes, tongue out, coral bandana) and the make_fun_submission_preflight skill (pure Python 3.13 stdlib only, verified with third-party imports blocked, PNG visually inspected, kit check run).
